@@ -19,8 +19,8 @@ export const minerals = {
     dark: "#64FFDA",
   },
   terracotta: {
-    light: "#8B4513",
-    dark: "#D4A574",
+    light: "#A0522D",
+    dark: "#E1B07E",
   },
 } as const;
 
