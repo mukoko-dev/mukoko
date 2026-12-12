@@ -32,7 +32,7 @@ export function FlagStrip({ className }: FlagStripProps) {
     "#0047AB", // Cobalt
     "#5D4037", // Gold
     "#004D40", // Malachite
-    "#8B4513", // Terracotta
+    "#A0522D", // Terracotta
   ];
 
   return (
