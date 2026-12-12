@@ -29,7 +29,7 @@ const variantColorMap: Record<BadgeVariant, { bg: string; text: string }> = {
     text: "#ffffff",
   },
   terracotta: {
-    bg: "var(--color-terracotta, #8B4513)",
+    bg: "var(--color-terracotta, #A0522D)",
     text: "#ffffff",
   },
 };
