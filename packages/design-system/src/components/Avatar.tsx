@@ -40,7 +40,7 @@ const fallbackColors = [
   "var(--color-cobalt, #0047AB)",
   "var(--color-gold, #5D4037)",
   "var(--color-malachite, #004D40)",
-  "var(--color-terracotta, #8B4513)",
+  "var(--color-terracotta, #A0522D)",
 ];
 
 export function Avatar({ src, name, size = "md", className }: AvatarProps) {
