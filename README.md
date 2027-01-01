@@ -36,9 +36,8 @@ the architecture decisions are real and settled. The implementations are not:
   removed in [#75](https://github.com/mukoko-dev/mukoko/pull/75). There is no
   `app/` directory.
 
-The design intent lives in [ARCHITECTURE.md](./ARCHITECTURE.md) and
-[docs/adr/](./docs/adr/). Treat both as specification, not as description of
-what runs today.
+The early design intent lives in [ARCHITECTURE.md](./ARCHITECTURE.md), kept as
+history, and in [docs/adr/](./docs/adr/). Neither describes what runs today.
 
 ---
 
@@ -184,7 +183,7 @@ House rules that trip people up:
 - Mini-apps use **Preact**, not React.
 - New workers use **Hono**.
 - Auth is **Stytch**; the primary database is **MongoDB Atlas**.
-- Brand wordmarks are lowercase: `mukoko`, `nyuchi`, `shamwari`, `bundu`.
+- Brand names take a capital letter: Mukoko, Nyuchi, Shamwari, Bundu.
 - Touch targets are at least 48px.
 
 [CLAUDE.md](./CLAUDE.md) is the full developer guide.
