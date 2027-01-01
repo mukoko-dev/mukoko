@@ -120,7 +120,7 @@ with its Sanity studio in `studio-mukoko-blog` there. The retired Next.js
 | Authentication | Stytch                               | [ADR 005](./docs/adr/005-stytch-auth.md)            |
 | Web hosting    | Vercel (superseded)                  | [ADR 006](./docs/adr/006-vercel-web-deployment.md)  |
 | Mini-app host  | Workers for Platforms                | [ADR 007](./docs/adr/007-workers-for-platforms.md)  |
-| Token economy  | Two tokens on Polygon PoS            | [ADR 008](./docs/adr/008-polygon-two-token.md)      |
+| Token economy  | An idea only; nothing is planned     | [ADR 008](./docs/adr/008-polygon-two-token.md)      |
 | Governance     | Foundation / operating company split | [ADR 009](./docs/adr/009-foundation-dual-entity.md) |
 
 MongoDB Atlas is the intended primary database; the workers type a
@@ -188,7 +188,7 @@ House rules that trip people up:
 - Touch targets are at least 48px.
 
 [CLAUDE.md](./CLAUDE.md) is the full developer guide.
-[ARCHITECTURE.md](./ARCHITECTURE.md) is the technical specification.
+[ARCHITECTURE.md](./ARCHITECTURE.md) is the February 2026 plan, kept as history.
 
 ---
 

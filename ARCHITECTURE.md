@@ -1,3 +1,7 @@
+> **Kept as history.** This is the February 2026 plan. It no longer describes Mukoko: the Flutter shell, the fixed number of mini-apps, the tokens on Polygon and the five minerals have all changed.
+>
+> Read these instead: [the Nyuchi Architecture](https://github.com/nyuchi/.github/blob/main/profile/canonical/NYUCHI_ARCHITECTURE.md) for how it is built, [the Mukoko Manifesto](https://github.com/mukoko-dev/.github/blob/main/profile/canonical/MUKOKO_MANIFESTO.md) for why, and [the ecosystem record](https://standards.bundu.org/ecosystem.jsonld) for what is open today.
+
 # mukoko — THE HIVE
 
 ## Digital Twin Social Ecosystem — Super App Architecture & Technical Specification
