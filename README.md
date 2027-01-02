@@ -11,8 +11,9 @@
 ![pnpm](https://img.shields.io/badge/pnpm-9.15.4-F69220?style=flat-square&logo=pnpm&logoColor=white)
 
 **Node:** 22 | **Package manager:** pnpm 9.15.4 | **Build:** Turborepo |
-**Marketing site:** [mukoko.com](https://mukoko.com) |
-**Identity service:** [id.mukoko.com](https://id.mukoko.com)
+**The app:** [mukoko.com](https://mukoko.com) |
+**Website:** [www.mukoko.com](https://www.mukoko.com) |
+**Sign in:** [accounts.mukoko.com](https://accounts.mukoko.com)
 
 ---
 
@@ -29,7 +30,9 @@ the architecture decisions are real and settled. The implementations are not:
   domain, so nothing here is deployed.
 - `honey/` exposes `/health` and `/` and nothing else; its `models/`,
   `routes/` and `services/` directories are empty.
-- mukoko.com is not built here: it lives in
+- The app at mukoko.com is not built here. It lives in
+  `mukoko-dev/super-app-web`, which is private.
+- The website at `www.mukoko.com` is not built here either. It lives in
   [`bundu-labs/marketing` `apps/mukoko`](https://github.com/bundu-labs/marketing/tree/main/apps/mukoko).
   The retired Next.js `web/` tree and its Sanity studio were removed.
 - The Flutter shell that earlier revisions of this README described was
@@ -58,12 +61,9 @@ super app shell. Six of them, plus a template.
 | `weather/`   | `@mukoko/weather`          | weather — zimbabwe forecasts          |
 | `_template/` | `@mukoko/miniapp-template` | the starting point for a new mini-app |
 
-The repository description names six apps — ID, Clips, Pulse, Connect, Novels
-and Events. Five of those are the mini-apps above. **ID is not a mini-app**: it
-is `services/id-api`, and the identity product that actually ships lives in a
-separate repository, [`mukoko-dev/mukoko-auth`](https://github.com/mukoko-dev/mukoko-auth)
-(deployed at [id.mukoko.com](https://id.mukoko.com)). **Weather is a seventh
-mini-app** the description omits.
+**Mukoko ID is not a mini-app.** It is `services/id-api` here, and the identity
+service that runs is separate: people sign in at
+[accounts.mukoko.com](https://accounts.mukoko.com).
 
 ### Services — `services/`
 
@@ -99,9 +99,9 @@ attached: personalization is meant to run for the user, not on them. It is a
 Python 3.12 FastAPI service (`nuchi-honey`, version 0.1.0) with a Dockerfile
 and a `docker-compose.yml`. Today it serves a health check and a root message.
 
-### Marketing site (mukoko.com)
+### Website
 
-Not in this repo. mukoko.com is the Astro site in
+Not in this repo. `www.mukoko.com` is the Astro site in
 [`bundu-labs/marketing` `apps/mukoko`](https://github.com/bundu-labs/marketing/tree/main/apps/mukoko),
 with its Sanity studio in `studio-mukoko-blog` there. The retired Next.js
 `web/` tree and `web/studio/` were removed from this repo.
@@ -160,11 +160,12 @@ request to `main`. Husky and lint-staged run ESLint and Prettier on commit.
 
 | Repository                                                                  | What it is                                  |
 | --------------------------------------------------------------------------- | ------------------------------------------- |
-| [`mukoko-dev/mukoko-auth`](https://github.com/mukoko-dev/mukoko-auth)       | Mukoko ID — the identity service that ships |
+| `mukoko-dev/super-app-web` (private)                                        | The Mukoko app, at mukoko.com               |
 | [`mukoko-dev/mukoko-lingo`](https://github.com/mukoko-dev/mukoko-lingo)     | Language learning                           |
 | [`mukoko-dev/mukoko-circles`](https://github.com/mukoko-dev/mukoko-circles) | Communities                                 |
+| [`mukoko-dev/mukoko-news`](https://github.com/mukoko-dev/mukoko-news)       | News from across Africa                     |
 | [`mukoko-dev/kweli-mcp`](https://github.com/mukoko-dev/kweli-mcp)           | Business, places and verification, over MCP |
-| `bundu-labs/marketing`                                                      | The marketing sites, including mukoko.com   |
+| `bundu-labs/marketing` (private)                                            | The websites, including `www.mukoko.com`    |
 
 ---
 
