@@ -32,7 +32,7 @@ the architecture decisions are real and settled. The implementations are not:
   `routes/` and `services/` directories are empty.
 - The app at mukoko.com is not built here. It lives in
   `mukoko-dev/super-app-web`, which is private.
-- The website at www.mukoko.com is not built here either. It lives in
+- The website at `www.mukoko.com` is not built here either. It lives in
   [`bundu-labs/marketing` `apps/mukoko`](https://github.com/bundu-labs/marketing/tree/main/apps/mukoko).
   The retired Next.js `web/` tree and its Sanity studio were removed.
 - The Flutter shell that earlier revisions of this README described was
@@ -99,9 +99,9 @@ attached: personalization is meant to run for the user, not on them. It is a
 Python 3.12 FastAPI service (`nuchi-honey`, version 0.1.0) with a Dockerfile
 and a `docker-compose.yml`. Today it serves a health check and a root message.
 
-### Website (www.mukoko.com)
+### Website
 
-Not in this repo. www.mukoko.com is the Astro site in
+Not in this repo. `www.mukoko.com` is the Astro site in
 [`bundu-labs/marketing` `apps/mukoko`](https://github.com/bundu-labs/marketing/tree/main/apps/mukoko),
 with its Sanity studio in `studio-mukoko-blog` there. The retired Next.js
 `web/` tree and `web/studio/` were removed from this repo.
@@ -165,7 +165,7 @@ request to `main`. Husky and lint-staged run ESLint and Prettier on commit.
 | [`mukoko-dev/mukoko-circles`](https://github.com/mukoko-dev/mukoko-circles) | Communities                                 |
 | [`mukoko-dev/mukoko-news`](https://github.com/mukoko-dev/mukoko-news)       | News from across Africa                     |
 | [`mukoko-dev/kweli-mcp`](https://github.com/mukoko-dev/kweli-mcp)           | Business, places and verification, over MCP |
-| `bundu-labs/marketing` (private)                                            | The websites, including www.mukoko.com      |
+| `bundu-labs/marketing` (private)                                            | The websites, including `www.mukoko.com`    |
 
 ---
 
